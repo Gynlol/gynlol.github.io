@@ -37,6 +37,10 @@ DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"
 VIDEOS_PATH = os.path.join(DATA_DIR, "videos.json")
 CHAMPIONS_PATH = os.path.join(DATA_DIR, "champions.json")
 PATCHES_PATH = os.path.join(DATA_DIR, "patches.json")
+# Corrections écrites à la main, par id de vidéo, pour une vidéo publiée
+# sans le rôle ou le rang (ex. {"role": "mid", "rank": "Master"}). Le rôle
+# sert aussi à lire la ligne « Nunu & Willump vs X 447LP » sans rôle.
+OVERRIDES_PATH = os.path.join(DATA_DIR, "video-overrides.json")
 # À partir de ce jour (date de publication UTC), le patch d'une vidéo est
 # celui qui était en ligne le jour de sa sortie, lu dans data/patches.json —
 # plus celui écrit dans le titre. Les vidéos plus anciennes ne bougent pas.
@@ -308,13 +312,32 @@ DESC_REGION_RE = re.compile(r"^\W*region\s*:\s*([A-Z]{2,4})\b",
 DESC_PATCH_RE = re.compile(r"\bpatch\s*:?\s*(\d+\.\d+)", re.IGNORECASE)
 
 
-def parse_description(desc, name_index, names):
+# Ligne sans rôle (« Nunu & Willump vs Vladimir 447LP ») : lue seulement
+# quand data/video-overrides.json donne le rôle de la vidéo.
+DESC_NOROLE_LINE_RE = re.compile(
+    r"^\W*nunu(?:\s*(?:&|and)\s*willump)?\s+vs\.?\s+(?P<tail>.+?)\s*$",
+    re.IGNORECASE | re.MULTILINE)
+
+
+def parse_description(desc, name_index, names, role_hint=None):
     """Champs lus dans la description, ou None si elle ne donne pas le
     matchup. Peut ne contenir que role/enemy si le reste manque."""
     if not desc:
         return None
     lines = [l for l in desc.splitlines() if l.strip()]
-    first = parse_title(lines[0], name_index, names) if lines else None
+    # Première ligne au gabarit « Nunu (& Willump) <Rôle> vs <Champion> … »,
+    # où qu'elle soit (le monteur la place en bas de description). Une ligne
+    # de timeline commence par un temps (« 12:00 Nunu … ») : jamais prise.
+    first = None
+    for line in lines:
+        first = parse_title(line, name_index, names)
+        if first:
+            break
+    if first is None and role_hint:
+        m = DESC_NOROLE_LINE_RE.search(desc)
+        if m:
+            first = parse_title("Nunu %s vs %s" % (role_hint, m.group("tail")),
+                                name_index, names)
 
     base = None
     m = DESC_ROLE_LINE_RE.search(desc)
@@ -354,12 +377,12 @@ def parse_description(desc, name_index, names):
     return out
 
 
-def parse_video(title, desc, name_index, names):
+def parse_video(title, desc, name_index, names, role_hint=None):
     """Description d'abord pour le matchup, le rang et les LP ; le titre
     complète (patch, résultat) et sert seul pour les anciennes vidéos dont la
     description n'a pas le gabarit. None = ni l'un ni l'autre : ignoré."""
     from_title = parse_title(title, name_index, names)
-    from_desc = parse_description(desc, name_index, names)
+    from_desc = parse_description(desc, name_index, names, role_hint)
     if from_desc is None:
         return from_title
     rec = dict(from_desc)
@@ -482,11 +505,18 @@ def main():
     dd_version = fetch_ddragon_version(old.get("meta", {}).get("ddragonVersion", "15.1.1"))
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     patches = update_patch_table(dd_version, today)
+    overrides = {}
+    if os.path.exists(OVERRIDES_PATH):
+        overrides = {k: v for k, v in load_json(OVERRIDES_PATH).items()
+                     if not k.startswith("_")}
     added, updated, ignored = [], [], []
     for e in entries:
         title = canonicalize_title(e["title"])
         desc = canonicalize_title(e.get("description", ""))
-        parsed = parse_video(title, desc, name_index, names)
+        fix = overrides.get(e["id"], {})
+        parsed = parse_video(title, desc, name_index, names, fix.get("role"))
+        if parsed is not None:
+            parsed.update({k: v for k, v in fix.items() if k in parsed})
         if parsed is None:
             ignored.append(e["title"])
             # Titre corrigé dans l'autre sens (matchait avant, plus maintenant)

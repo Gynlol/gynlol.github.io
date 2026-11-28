@@ -1,0 +1,4 @@
+{
+  "_aide": "Corrections à la main par id YouTube, pour une vidéo publiée sans rôle ou sans rang dans la description. Clés possibles : role (top/mid/adc/support), rank, division, lp, patch.",
+  "UaSD-B_jRCA": {"role": "mid", "rank": "Master"}
+}

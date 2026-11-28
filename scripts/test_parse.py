@@ -170,6 +170,16 @@ Game ELO: Master 843 LP
 Mid lane: Nunu & Willump vs Twisted Fate
 Region: EUW | Patch: 26.21
 """
+# Gabarit du monteur (27/11/2026) : liens en haut, ligne matchup plus bas.
+MONTEUR_DESC = """🔥 Retrouve-moi partout ! 🔥
+
+📺 Twitch : https://www.twitch.tv/gyn_lol
+
+Nunu & Willump Mid vs Vladimir Master 447LP
+
+#gyn #Nunu #Jungle #shorts
+"""
+MONTEUR_SANS_ROLE = MONTEUR_DESC.replace("Mid vs Vladimir Master ", "vs Vladimir ")
 # Titres SANS matchup ni LP (gabarit depuis le 27/11/2026) : tout vient de
 # la description, sauf le patch du titre.
 DESC_CASES = [
@@ -185,6 +195,12 @@ DESC_CASES = [
     # Description hors gabarit : repli sur le titre (anciennes vidéos).
     ("Nunu Top vs Jax Master 40LP | Patch 26.20", "Merci d'avoir regardé !",
      {"role": "top", "enemy": "Jax", "lp": 40, "patch": "26.20"}),
+    ("JE FAIS COULER DU SANG EN SOLOQUEUE ! | Nunu & Willump vs Vladimir",
+     MONTEUR_DESC,
+     {"role": "mid", "enemy": "Vladimir", "rank": "Master", "lp": 447}),
+    # Sans rôle nulle part : ignoré (le rôle vient alors de video-overrides.json).
+    ("JE FAIS COULER DU SANG EN SOLOQUEUE ! | Nunu & Willump vs Vladimir",
+     MONTEUR_SANS_ROLE, None),
     # Un « Nunu vs X » dans la timeline n'est pas un matchup.
     ("Best-of du stream",
      "Stream du soir\n\n12:00 Nunu Mid vs Ahri — gros outplay\n",
@@ -222,6 +238,10 @@ def check_patches():
 
 def check_descriptions(index, names):
     failures = 0
+    got = parse_video("x", MONTEUR_SANS_ROLE, index, names, "mid")
+    ok = bool(got) and got["role"] == "mid" and got["enemy"] == "Vladimir" and got["lp"] == 447
+    failures += not ok
+    print(f"{'OK ' if ok else 'FAIL'} desc sans rôle + rôle donné -> {got and (got['role'], got['enemy'], got['lp'])}")
     for title, desc, want in DESC_CASES:
         got = parse_video(title, desc, index, names)
         if want is None:
