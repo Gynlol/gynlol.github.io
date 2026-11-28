@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.23.1",
-    "updated": "2026-11-27T17:59:35Z"
+    "updated": "2026-11-28T14:05:36Z"
   },
   "videos": [
+    {
+      "id": "UaSD-B_jRCA",
+      "title": "JE FAIS COULER DU SANG EN SOLOQUEUE ! | Nunu & Willump vs Vladimir",
+      "published": "2026-11-27T18:39:41+00:00",
+      "role": "mid",
+      "enemy": "Vladimir",
+      "enemyName": "Vladimir",
+      "patch": "26.23",
+      "rank": "Master",
+      "division": null,
+      "lp": 447,
+      "region": null,
+      "result": null
+    },
     {
       "id": "AdLWBhFPotc",
       "title": "Nunu and Willump ADC vs Yunara Diamond 3 48LP | Patch 26.23",
