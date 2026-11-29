@@ -324,6 +324,9 @@ def parse_description(desc, name_index, names, role_hint=None):
     matchup. Peut ne contenir que role/enemy si le reste manque."""
     if not desc:
         return None
+    # Le monteur met parfois les LP seuls sur la ligne suivante
+    # (« Nunu & Willump vs Zed » puis « 477 LP ») : on les recolle.
+    desc = re.sub(r"[ \t]*\n\s*(\d+\s*LP)\b", r" \1", desc, flags=re.IGNORECASE)
     lines = [l for l in desc.splitlines() if l.strip()]
     # Première ligne au gabarit « Nunu (& Willump) <Rôle> vs <Champion> … »,
     # où qu'elle soit (le monteur la place en bas de description). Une ligne
@@ -357,6 +360,10 @@ def parse_description(desc, name_index, names, role_hint=None):
         rank, division, lp = parse_rank(em.group("rest"))
     if rank is None and lp is None and first:
         rank, division, lp = first["rank"], first["division"], first["lp"]
+    # Plus de 100 LP sans rang écrit : seul Master (ou au-dessus) dépasse
+    # 100 LP, on affiche Master.
+    if rank is None and lp is not None and lp > 100:
+        rank = "Master"
     out.update({"rank": rank, "division": division, "lp": lp})
 
     rm = DESC_REGION_RE.search(desc)
