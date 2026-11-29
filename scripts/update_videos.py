@@ -384,12 +384,18 @@ def parse_description(desc, name_index, names, role_hint=None):
     return out
 
 
+DEFAULT_ROLE = "mid"
+
+
 def parse_video(title, desc, name_index, names, role_hint=None):
     """Description d'abord pour le matchup, le rang et les LP ; le titre
     complète (patch, résultat) et sert seul pour les anciennes vidéos dont la
     description n'a pas le gabarit. None = ni l'un ni l'autre : ignoré."""
     from_title = parse_title(title, name_index, names)
-    from_desc = parse_description(desc, name_index, names, role_hint)
+    # Rôle absent de la ligne « Nunu & Willump vs X » : Mid par défaut
+    # (décision du créateur, 30/11/2026). video-overrides.json corrige une
+    # vidéo jouée dans un autre rôle.
+    from_desc = parse_description(desc, name_index, names, role_hint or DEFAULT_ROLE)
     if from_desc is None:
         return from_title
     rec = dict(from_desc)

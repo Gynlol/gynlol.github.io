@@ -198,9 +198,13 @@ DESC_CASES = [
     ("JE FAIS COULER DU SANG EN SOLOQUEUE ! | Nunu & Willump vs Vladimir",
      MONTEUR_DESC,
      {"role": "mid", "enemy": "Vladimir", "rank": "Master", "lp": 447}),
-    # Sans rôle nulle part : ignoré (le rôle vient alors de video-overrides.json).
+    # Sans rôle nulle part : Mid par défaut.
     ("JE FAIS COULER DU SANG EN SOLOQUEUE ! | Nunu & Willump vs Vladimir",
-     MONTEUR_SANS_ROLE, None),
+     MONTEUR_SANS_ROLE, {"role": "mid", "enemy": "Vladimir", "lp": 447}),
+    # LP seuls sur la ligne suivante, sans rang : Master.
+    ("LE MATCHUP DE CON ! | Nunu & Willump vs Locke",
+     "🔥 Retrouve-moi partout !\n\nNunu & Willump vs Locke\n507 LP\n\n#gyn #Jungle\n",
+     {"role": "mid", "enemy": "Locke", "rank": "Master", "lp": 507}),
     # Un « Nunu vs X » dans la timeline n'est pas un matchup.
     ("Best-of du stream",
      "Stream du soir\n\n12:00 Nunu Mid vs Ahri — gros outplay\n",
