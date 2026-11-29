@@ -3,9 +3,37 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.23.1",
-    "updated": "2026-11-28T14:05:36Z"
+    "updated": "2026-11-29T23:06:44Z"
   },
   "videos": [
+    {
+      "id": "Qu5f6JNxraQ",
+      "title": "LE MATCHUP DE CON ! | Nunu & Willump vs Locke",
+      "published": "2026-11-29T17:45:21+00:00",
+      "role": "mid",
+      "enemy": "Locke",
+      "enemyName": "Locke",
+      "patch": "26.23",
+      "rank": "Master",
+      "division": null,
+      "lp": 507,
+      "region": null,
+      "result": null
+    },
+    {
+      "id": "2RifralqRU0",
+      "title": "JE CROIS QUE MA KALISTA WINTRADE ?! | Nunu & Willump vs Zed",
+      "published": "2026-11-28T18:00:30+00:00",
+      "role": "mid",
+      "enemy": "Zed",
+      "enemyName": "Zed",
+      "patch": "26.23",
+      "rank": "Master",
+      "division": null,
+      "lp": 477,
+      "region": null,
+      "result": null
+    },
     {
       "id": "UaSD-B_jRCA",
       "title": "JE FAIS COULER DU SANG EN SOLOQUEUE ! | Nunu & Willump vs Vladimir",
