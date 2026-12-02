@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.23.1",
-    "updated": "2026-12-01T17:55:35Z"
+    "updated": "2026-12-02T17:57:29Z"
   },
   "videos": [
+    {
+      "id": "lR0uMbdKqro",
+      "title": "LE MATCHUP DE CON ! | Nunu & Willump vs Locke",
+      "published": "2026-12-02T17:45:28+00:00",
+      "role": "mid",
+      "enemy": "Akali",
+      "enemyName": "Akali",
+      "patch": "26.23",
+      "rank": "Master",
+      "division": null,
+      "lp": 530,
+      "region": null,
+      "result": null
+    },
     {
       "id": "N7DU9wa9w-U",
       "title": "COMMENT 1V9 SON EARLY GAME AVEC NUNU MID ! | Nunu & Willump vs Akali",
