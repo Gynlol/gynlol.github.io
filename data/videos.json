@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.23.1",
-    "updated": "2026-12-02T17:57:29Z"
+    "updated": "2026-12-03T17:46:24Z"
   },
   "videos": [
+    {
+      "id": "SSW1oISZ_UM",
+      "title": "JE SAIS PAS COMMENT J'AI GAGNÉ MAIS C'EST INCROYABLE ! | Nunu & Willump vs Diana",
+      "published": "2026-12-03T17:45:12+00:00",
+      "role": "mid",
+      "enemy": "Ahri",
+      "enemyName": "Ahri",
+      "patch": "26.23",
+      "rank": "Master",
+      "division": null,
+      "lp": 565,
+      "region": null,
+      "result": null
+    },
     {
       "id": "lR0uMbdKqro",
       "title": "LE MATCHUP DE CON ! | Nunu & Willump vs Locke",
