@@ -3,7 +3,7 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.23.1",
-    "updated": "2026-12-03T17:46:24Z"
+    "updated": "2026-12-04T14:12:18Z"
   },
   "videos": [
     {
@@ -11,8 +11,8 @@
       "title": "JE SAIS PAS COMMENT J'AI GAGNÉ MAIS C'EST INCROYABLE ! | Nunu & Willump vs Diana",
       "published": "2026-12-03T17:45:12+00:00",
       "role": "mid",
-      "enemy": "Ahri",
-      "enemyName": "Ahri",
+      "enemy": "Diana",
+      "enemyName": "Diana",
       "patch": "26.23",
       "rank": "Master",
       "division": null,
@@ -22,7 +22,7 @@
     },
     {
       "id": "lR0uMbdKqro",
-      "title": "LE MATCHUP DE CON ! | Nunu & Willump vs Locke",
+      "title": "LE MATCHUP DE CON ! | Nunu & Willump vs Akali",
       "published": "2026-12-02T17:45:28+00:00",
       "role": "mid",
       "enemy": "Akali",
@@ -129,20 +129,6 @@
       "rank": "Master",
       "division": null,
       "lp": 637,
-      "region": "EUW",
-      "result": null
-    },
-    {
-      "id": "okJgpfKzrHU",
-      "title": "Nunu and Willump Mid vs Locke Master 517LP | Patch 26.22",
-      "published": "2026-11-23T23:00:39+00:00",
-      "role": "mid",
-      "enemy": "Locke",
-      "enemyName": "Locke",
-      "patch": "26.22",
-      "rank": "Master",
-      "division": null,
-      "lp": 517,
       "region": "EUW",
       "result": null
     },
@@ -400,7 +386,7 @@
     },
     {
       "id": "HC5ku8IDVHo",
-      "title": "Nunu Mid vs Aurelion Sol   Master 458 LP   Patch 26 21",
+      "title": "Nunu and Willump Mid vs Aurelion Sol Master 458LP | Patch 26.21",
       "published": "2026-11-12T11:00:24+00:00",
       "role": "mid",
       "enemy": "AurelionSol",
