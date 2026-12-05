@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.23.1",
-    "updated": "2026-12-04T17:59:24Z"
+    "updated": "2026-12-05T17:58:11Z"
   },
   "videos": [
+    {
+      "id": "6bh0dk71Uj0",
+      "title": "HEUREUSEMENT QUE MES MATES NE SONT PAS TOUS COMME MOI ! | Nunu & Willump vs Ekko",
+      "published": "2026-12-05T17:45:02+00:00",
+      "role": "mid",
+      "enemy": "Ekko",
+      "enemyName": "Ekko",
+      "patch": "26.23",
+      "rank": "Master",
+      "division": null,
+      "lp": 582,
+      "region": null,
+      "result": null
+    },
     {
       "id": "uVS_Zd5T8B4",
       "title": "COMMENT NE PAS JOUER UNE LANE INJOUABLE MDR ! | Nunu & Willump vs Vayne",
