@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.23.1",
-    "updated": "2026-12-05T17:58:11Z"
+    "updated": "2026-12-06T17:53:37Z"
   },
   "videos": [
+    {
+      "id": "Q2zK3eaPJDE",
+      "title": "APRÈS UNE BELLE WIN LES SAINTS DOUBLE LP ! | Nunu & Willump vs Aurelion Sol",
+      "published": "2026-12-06T17:45:32+00:00",
+      "role": "mid",
+      "enemy": "AurelionSol",
+      "enemyName": "Aurelion Sol",
+      "patch": "26.23",
+      "rank": "Master",
+      "division": null,
+      "lp": 636,
+      "region": null,
+      "result": null
+    },
     {
       "id": "6bh0dk71Uj0",
       "title": "HEUREUSEMENT QUE MES MATES NE SONT PAS TOUS COMME MOI ! | Nunu & Willump vs Ekko",
