@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.24.1",
-    "updated": "2026-12-08T21:28:27Z"
+    "updated": "2026-12-12T18:01:41Z"
   },
   "videos": [
+    {
+      "id": "CcdfO8Z7Mxg",
+      "title": "LEBLANC N'ARRIVE PAS À SUIVRE MA CADENCE ! | Nunu & Willump vs LeBlanc",
+      "published": "2026-12-12T17:45:14+00:00",
+      "role": "mid",
+      "enemy": "Leblanc",
+      "enemyName": "LeBlanc",
+      "patch": "26.24",
+      "rank": "Master",
+      "division": null,
+      "lp": 634,
+      "region": null,
+      "result": null
+    },
     {
       "id": "Q2zK3eaPJDE",
       "title": "APRÈS UNE BELLE WIN LES SAINTS DOUBLE LP ! | Nunu & Willump vs Aurelion Sol",
