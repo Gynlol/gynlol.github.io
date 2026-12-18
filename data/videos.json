@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.24.1",
-    "updated": "2026-12-12T18:01:41Z"
+    "updated": "2026-12-18T16:24:51Z"
   },
   "videos": [
+    {
+      "id": "cp-zeGqrzDA",
+      "title": "UN EARLY CHILL MAIS UN LATE BORDÉLIQUE ! | Nunu & Willump vs Kayle",
+      "published": "2026-12-18T16:15:36+00:00",
+      "role": "mid",
+      "enemy": "Ekko",
+      "enemyName": "Ekko",
+      "patch": "26.24",
+      "rank": "Master",
+      "division": null,
+      "lp": 540,
+      "region": null,
+      "result": null
+    },
     {
       "id": "CcdfO8Z7Mxg",
       "title": "LEBLANC N'ARRIVE PAS À SUIVRE MA CADENCE ! | Nunu & Willump vs LeBlanc",
