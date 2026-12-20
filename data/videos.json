@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.24.1",
-    "updated": "2026-12-19T16:01:10Z"
+    "updated": "2026-12-20T16:03:05Z"
   },
   "videos": [
+    {
+      "id": "7YCYzEskGMU",
+      "title": "COURS, COURS PETIT VIKTOR TANT QUE TU LE PEUX ! | Nunu & Willump vs Viktor",
+      "published": "2026-12-20T16:00:06+00:00",
+      "role": "mid",
+      "enemy": "Viktor",
+      "enemyName": "Viktor",
+      "patch": "26.24",
+      "rank": null,
+      "division": null,
+      "lp": null,
+      "region": null,
+      "result": null
+    },
     {
       "id": "bPZzW_qp-VU",
       "title": "LE PAUVRE MALZAHAR N'A RIEN COMPRIS ! | Nunu & Willump vs Malzahar",
