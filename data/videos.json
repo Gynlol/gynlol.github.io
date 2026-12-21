@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.24.1",
-    "updated": "2026-12-20T16:03:05Z"
+    "updated": "2026-12-21T16:14:21Z"
   },
   "videos": [
+    {
+      "id": "35lhP4867-s",
+      "title": "LEBLANC, MAIS QUEL ENFER CE PERSO ! | Nunu & Willump vs LeBlanc",
+      "published": "2026-12-21T16:00:38+00:00",
+      "role": "mid",
+      "enemy": "Leblanc",
+      "enemyName": "LeBlanc",
+      "patch": "26.24",
+      "rank": null,
+      "division": null,
+      "lp": null,
+      "region": null,
+      "result": null
+    },
     {
       "id": "7YCYzEskGMU",
       "title": "COURS, COURS PETIT VIKTOR TANT QUE TU LE PEUX ! | Nunu & Willump vs Viktor",
