@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.24.1",
-    "updated": "2026-12-21T16:14:21Z"
+    "updated": "2026-12-22T16:01:42Z"
   },
   "videos": [
+    {
+      "id": "CNEykb5pPgs",
+      "title": "PERSONNE NE PEUT ALLER AUSSI VITE QUE MOI ! | Nunu & Willump vs Pantheon",
+      "published": "2026-12-22T16:00:05+00:00",
+      "role": "mid",
+      "enemy": "Pantheon",
+      "enemyName": "Pantheon",
+      "patch": "26.24",
+      "rank": null,
+      "division": null,
+      "lp": null,
+      "region": null,
+      "result": null
+    },
     {
       "id": "35lhP4867-s",
       "title": "LEBLANC, MAIS QUEL ENFER CE PERSO ! | Nunu & Willump vs LeBlanc",
