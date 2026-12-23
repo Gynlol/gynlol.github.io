@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.24.1",
-    "updated": "2026-12-22T16:01:42Z"
+    "updated": "2026-12-23T16:01:14Z"
   },
   "videos": [
+    {
+      "id": "xup9C15XJz8",
+      "title": "JE SUIS VRAIMENT CET HOMME ! | Nunu & Willump vs Akali (443 LP)",
+      "published": "2026-12-23T16:00:14+00:00",
+      "role": "mid",
+      "enemy": "Akali",
+      "enemyName": "Akali",
+      "patch": "26.24",
+      "rank": null,
+      "division": null,
+      "lp": null,
+      "region": null,
+      "result": null
+    },
     {
       "id": "CNEykb5pPgs",
       "title": "PERSONNE NE PEUT ALLER AUSSI VITE QUE MOI ! | Nunu & Willump vs Pantheon",
