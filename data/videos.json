@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.24.1",
-    "updated": "2026-12-23T16:01:14Z"
+    "updated": "2026-12-24T16:24:02Z"
   },
   "videos": [
+    {
+      "id": "ILdJ3mn1Li4",
+      "title": "JE FINIS ENFIN CETTE GAME INTERMINABLE ! | Nunu & Willump vs Veigar (268 LP)",
+      "published": "2026-12-24T16:00:09+00:00",
+      "role": "mid",
+      "enemy": "Veigar",
+      "enemyName": "Veigar",
+      "patch": "26.24",
+      "rank": null,
+      "division": null,
+      "lp": null,
+      "region": null,
+      "result": null
+    },
     {
       "id": "xup9C15XJz8",
       "title": "JE SUIS VRAIMENT CET HOMME ! | Nunu & Willump vs Akali (443 LP)",
