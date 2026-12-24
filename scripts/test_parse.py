@@ -205,6 +205,21 @@ DESC_CASES = [
     ("LE MATCHUP DE CON ! | Nunu & Willump vs Locke",
      "🔥 Retrouve-moi partout !\n\nNunu & Willump vs Locke\n507 LP\n\n#gyn #Jungle\n",
      {"role": "mid", "enemy": "Locke", "rank": "Master", "lp": 507}),
+    # « LP : 597 LP » sur la ligne suivante (gabarit depuis le 19/12/2026).
+    ("PERSONNE NE PEUT ALLER AUSSI VITE ! | Nunu & Willump vs Pantheon",
+     "Retrouve-moi partout !\n\nNunu & Willump vs Pantheon\nLP : 597 LP\n\n#gyn\n",
+     {"role": "mid", "enemy": "Pantheon", "rank": "Master", "lp": 597}),
+    ("ACCROCHE ! | Nunu & Willump vs Pantheon",
+     "Nunu & Willump vs Pantheon\nLP: 597\n",
+     {"enemy": "Pantheon", "rank": "Master", "lp": 597}),
+    # LP seulement dans le titre.
+    ("JE SUIS CET HOMME ! | Nunu & Willump vs Akali (443 LP)",
+     "Nunu & Willump vs Akali\n",
+     {"enemy": "Akali", "rank": "Master", "lp": 443}),
+    # Description recopiée d'une autre vidéo : le titre donne l'adversaire.
+    ("UN EARLY CHILL ! | Nunu & Willump vs Kayle",
+     "Nunu & Willump vs Ekko\n540 LP\n",
+     {"enemy": "Kayle", "enemyName": "Kayle", "rank": "Master", "lp": 540}),
     # Un « Nunu vs X » dans la timeline n'est pas un matchup.
     ("Best-of du stream",
      "Stream du soir\n\n12:00 Nunu Mid vs Ahri — gros outplay\n",

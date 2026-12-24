@@ -325,8 +325,11 @@ def parse_description(desc, name_index, names, role_hint=None):
     if not desc:
         return None
     # Le monteur met parfois les LP seuls sur la ligne suivante
-    # (« Nunu & Willump vs Zed » puis « 477 LP ») : on les recolle.
-    desc = re.sub(r"[ \t]*\n\s*(\d+\s*LP)\b", r" \1", desc, flags=re.IGNORECASE)
+    # (« Nunu & Willump vs Zed » puis « 477 LP », ou « LP : 477 LP » depuis
+    # le 19/12/2026) : on les recolle.
+    desc = re.sub(r"[ \t]*\n\s*(?:LP\s*:\s*(\d+)(?:\s*LP)?|(\d+)\s*LP)\b",
+                  lambda m: " %s LP" % (m.group(1) or m.group(2)),
+                  desc, flags=re.IGNORECASE)
     lines = [l for l in desc.splitlines() if l.strip()]
     # Première ligne au gabarit « Nunu (& Willump) <Rôle> vs <Champion> … »,
     # où qu'elle soit (le monteur la place en bas de description). Une ligne
@@ -386,12 +389,20 @@ def parse_description(desc, name_index, names, role_hint=None):
 
 DEFAULT_ROLE = "mid"
 
+# Fin de titre du monteur : « ACCROCHE ! | Nunu & Willump vs Akali (443 LP) ».
+TITLE_TAIL_RE = re.compile(
+    r"\|\s*nunu(?:\s*(?:&|and)\s*willump)?\s+vs\.?\s+(?P<tail>[^|]+)$",
+    re.IGNORECASE)
+
 
 def parse_video(title, desc, name_index, names, role_hint=None):
     """Description d'abord pour le matchup, le rang et les LP ; le titre
     complète (patch, résultat) et sert seul pour les anciennes vidéos dont la
     description n'a pas le gabarit. None = ni l'un ni l'autre : ignoré."""
     from_title = parse_title(title, name_index, names)
+    tail = TITLE_TAIL_RE.search(title)
+    from_tail = parse_title("Nunu %s vs %s" % (role_hint or DEFAULT_ROLE, tail.group("tail")),
+                            name_index, names) if tail else None
     # Rôle absent de la ligne « Nunu & Willump vs X » : Mid par défaut
     # (décision du créateur, 30/11/2026). video-overrides.json corrige une
     # vidéo jouée dans un autre rôle.
@@ -399,6 +410,17 @@ def parse_video(title, desc, name_index, names, role_hint=None):
     if from_desc is None:
         return from_title
     rec = dict(from_desc)
+    if from_tail:
+        # Le monteur recopie parfois la description d'une autre vidéo (Kayle
+        # du 18/12/2026 décrite « vs Ekko ») : son titre donne l'adversaire.
+        if from_tail["enemy"] in names:
+            rec["enemy"], rec["enemyName"] = from_tail["enemy"], from_tail["enemyName"]
+        if rec.get("lp") is None and from_tail["lp"] is not None:
+            rec["lp"] = from_tail["lp"]
+            if rec.get("rank") is None:
+                rec["rank"], rec["division"] = from_tail["rank"], from_tail["division"]
+            if rec["rank"] is None and rec["lp"] > 100:
+                rec["rank"] = "Master"
     # Le patch reste dans le titre même sans matchup (« … | Patch 26.23 »).
     tp = re.search(r"patch\s+(\d+\.\d+)", title, re.IGNORECASE)
     if tp:
