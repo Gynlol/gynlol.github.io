@@ -3,9 +3,23 @@
     "channelId": "UCbCzW8Qt_rDveIhHsVyOGUA",
     "channelUrl": "https://www.youtube.com/@GynReplays",
     "ddragonVersion": "16.24.1",
-    "updated": "2026-12-24T16:19:05Z"
+    "updated": "2026-12-25T16:12:41Z"
   },
   "videos": [
+    {
+      "id": "6myKlHbhIUE",
+      "title": "NUNU EST JUSTE TROP FUN ! | Nunu & Willump vs Katarina (201 LP)",
+      "published": "2026-12-25T16:00:00+00:00",
+      "role": "mid",
+      "enemy": "Katarina",
+      "enemyName": "Katarina",
+      "patch": "26.24",
+      "rank": "Master",
+      "division": null,
+      "lp": 201,
+      "region": null,
+      "result": null
+    },
     {
       "id": "ILdJ3mn1Li4",
       "title": "JE FINIS ENFIN CETTE GAME INTERMINABLE ! | Nunu & Willump vs Veigar (268 LP)",
